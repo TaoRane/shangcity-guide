@@ -1,0 +1,101 @@
+{
+  "wall": {
+    "Artist": "Yumeto",
+    "LicenseShortName": "CC BY-SA 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "ImageDescription": "East wall of the Zhengzhou Shang city",
+    "page": "https://commons.wikimedia.org/wiki/File:20250527_East_wall_of_the_Zhengzhou_Shang_city.jpg",
+    "file": "wall.jpg"
+  },
+  "site": {
+    "Artist": "Windmemories",
+    "LicenseShortName": "CC BY-SA 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "ImageDescription": "Zhengzhou Shang City Site",
+    "page": "https://commons.wikimedia.org/wiki/File:20240817_Zhengzhou_Shang_City_Site_02.jpg",
+    "file": "site.jpg"
+  },
+  "museum": {
+    "Artist": "Yumeto",
+    "LicenseShortName": "CC BY-SA 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "ImageDescription": "Zhengzhou Shang Capital Site Museum",
+    "page": "https://commons.wikimedia.org/wiki/File:20250527_Zhengzhou_Shangdu_Yizhi_Bowuyuan.jpg",
+    "file": "museum.jpg"
+  },
+  "excavation": {
+    "Artist": "Windmemories",
+    "LicenseShortName": "CC BY-SA 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "ImageDescription": "Model showing the Excavation of Three Bronze Dings at Zhangzhai Nanjie in 1974",
+    "page": "https://commons.wikimedia.org/wiki/File:20240817_Model_showing_the_Excavation_of_Three_Bronze_Dings_at_Zhangzhai_Nanjie_in_1974.jpg",
+    "file": "excavation.jpg"
+  },
+  "bronze": {
+    "Artist": "Gary Todd from Xinzheng, China",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Shang_bronze_ding,_Zhengzhou_(9848957874).jpg",
+    "file": "bronze.jpg"
+  },
+  "pottery": {
+    "Artist": "Windmemories",
+    "LicenseShortName": "CC BY-SA 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20240817_Pottery_Ding,_Zhengzhou_Shang_City_Site,_Shang.jpg",
+    "file": "pottery.jpg"
+  },
+  "oracle": {
+    "Artist": "Gary Lee Todd, Ph.D.",
+    "LicenseShortName": "CC0",
+    "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Shang_Ox_Bone_Oracle_Bone_01.jpg",
+    "file": "oracle.jpg"
+  },
+  "millet": {
+    "Artist": "Roger Culos",
+    "LicenseShortName": "CC BY-SA 4.0",
+    "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Setaria_italica_MHNT.BOT.2015.34.19.jpg",
+    "file": "millet.jpg"
+  },
+  "map-zhengzhou": {
+    "Source": "小组提供的参考图片集",
+    "file": "map-zhengzhou.png"
+  },
+  "map-district": {
+    "Source": "小组提供的参考图片集",
+    "file": "map-district.jpg"
+  },
+  "casting-workshop": {
+    "Source": "小组提供的参考图片集",
+    "file": "casting-workshop.jpg"
+  },
+  "ding-display": {
+    "Source": "小组提供的参考图片集",
+    "file": "ding-display.jpg"
+  },
+  "daily-workshop": {
+    "Source": "小组提供的参考图片集",
+    "file": "daily-workshop.jpg"
+  },
+  "building-workshop": {
+    "Source": "小组提供的参考图片集",
+    "file": "building-workshop.jpg"
+  },
+  "plan-city": {
+    "Source": "小组提供的参考图片集",
+    "OriginalName": "商代都城复原示意图.jpg",
+    "file": "plan-city.jpg"
+  },
+  "plan-palace": {
+    "Source": "小组提供的参考图片集",
+    "OriginalName": "宫殿复原示意图.jpg",
+    "file": "plan-palace.jpg"
+  },
+  "plan-bronze": {
+    "Source": "小组提供的参考图片集",
+    "OriginalName": "青铜鼎展出.jpg",
+    "file": "plan-bronze.jpg"
+  }
+}
